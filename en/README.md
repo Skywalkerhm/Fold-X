@@ -4,15 +4,17 @@
 
 **Fold-X: a real-time multimodal analysis model trained at low cost—more accurate, faster, and more cost-efficient.**
 
-Fold-X turns text and images into judgments, choices, and scores your application can use. Flash-1.3 text and image APIs are available now.
+Fold-X helps applications decide what to do next and where to look. It can read game states, match a description to a video frame, and flag details for a person to inspect.
 
-Fold-X Max has completed training.
+- **[Choose and coordinate actions](https://skywalkerhm.github.io/Fold-X/en/#01-go)** · 01–04　From choosing a move in Go to coordinating signals across 62 intersections.
+- **[Find and interpret visual details](https://skywalkerhm.github.io/Fold-X/en/#05-visual)** · 05–08　Use words or a reference image to find a scene, examine an artwork, or inspect bedding.
+- **[Generate video and reconstruct space](https://skywalkerhm.github.io/Fold-X/en/#video-generation)** · 09–10　Explore continuity across shots, estimate depth in a photo, and rotate a reconstructed 3D object.
 
-[Request API access](docs/contact.md) · [API guide](docs/api.md) · [FAQ](docs/faq.md) · [Full showcase](https://skywalkerhm.github.io/Fold-X/en/index.html)
+[Open the interactive showcase](https://skywalkerhm.github.io/Fold-X/en/) · [API guide](docs/api.md)
 
-## Ten capabilities to explore
+## Explore the ten cases
 
-### 01 · Intelligence & strategic judgment — Go
+### 01 · Strategic judgment — Go
 
 Fold-X Flash plays White against DeepSeek on a 19×19 Go board. The game shows a sequence of decisions that depend on the position, the available moves, and their consequences.
 
@@ -28,9 +30,9 @@ With enemies moving, terrain changing, and limited time to act, Fold-X repeatedl
 
 [Video and key frames](cases/02-mario.md) · [Open player](https://skywalkerhm.github.io/Fold-X/en/cases/02-mario.html)
 
-### 03 · Decisions in complex environments — Robot courier
+### 03 · Decisions in a changing environment — Robot delivery and following
 
-In an Unreal Engine city simulation, Fold-X makes ongoing decisions using weather, pedestrians, vehicles, signals, and task progress, completing three deliveries and returning to the station after each. Randomized changes in the scenario—and their effects on visibility, passage conditions, and interactions—inform ongoing decisions.
+In a simulated city, Fold-X adapts to changes in weather, traffic, and pedestrian movement. The courier completes three deliveries, returning to the station after each. A separate demo shows the robot following a guide who is briefly obscured.
 
 
 **5× playback · approx. 4 minutes · UE simulation**
@@ -45,7 +47,7 @@ In an Unreal Engine city simulation, Fold-X supports identifying and following a
 
 [Watch all scenarios and review results →](https://skywalkerhm.github.io/Fold-X/en/cases/03-robot.html#follow-delivery)
 
-### 04 · Coordinated decisions — Traffic signal coordination
+### 04 · Coordinated decisions — Traffic signals
 
 Fold-X participates in signal decisions across 62 intersections as simulated traffic conditions change. Releasing traffic at one junction affects downstream roads, so each local choice needs to be considered in the context of the wider network.
 
@@ -53,7 +55,7 @@ Fold-X participates in signal decisions across 62 intersections as simulated tra
 
 [Video and key frames](cases/04-traffic.md) · [Open player](https://skywalkerhm.github.io/Fold-X/en/cases/04-traffic.html)
 
-### 05 · Understanding images through language — Natural-language visual search
+### 05 · Visual search with language — Monitoring and video search
 
 Describe an object, an activity, or a combination of conditions in natural language. Fold-X evaluates whether a scene matches. The monitoring application records matching frames, while video search returns candidate thumbnails and timestamps for review.
 
@@ -61,7 +63,7 @@ Describe an object, an activity, or a combination of conditions in natural langu
 
 [Video and key frames](cases/05-visual.md) · [Open player](https://skywalkerhm.github.io/Fold-X/en/cases/05-visual.html)
 
-### 06 · Image-guided understanding & recognition — Reference-image search
+### 06 · Visual search by example — Reference-image search
 
 A reference image provides the visual target. The application compares it with an image collection or video frames, then displays candidates, scores, and video timestamps for review.
 
@@ -69,7 +71,7 @@ A reference image provides the visual target. The application compares it with a
 
 [Video and key frames](cases/06-image-search.md) · [Open player](https://skywalkerhm.github.io/Fold-X/en/cases/06-image-search.html)
 
-### 07 · Aesthetic understanding & close observation — Art appreciation and antique observation
+### 07 · Interpreting visual details — Art and antiques
 
 The art demo explores how lines, color, composition, and spatial relationships shape the mood of paintings and photographs. The antique demo applies close visual observation to objects, distinguishing visible clues from questions that need further examination.
 
@@ -77,9 +79,9 @@ The art demo explores how lines, color, composition, and spatial relationships s
 
 [Video and key frames](cases/07-art.md) · [Open player](https://skywalkerhm.github.io/Fold-X/en/cases/07-art.html)
 
-### 08 · Fine-detail visual quality inspection — Bedding quality inspection: hair detection
+### 08 · Fine-detail quality inspection — Finding hairs on bedding
 
-The application supports bedding cleanliness checks by flagging fine, low-contrast hair candidates among fabric textures and folds, marking their locations, and opening enlarged views. The focus is visual quality inspection: spotting potential issues, locating the evidence, and supporting human review.
+On wrinkled or patterned bedding, the application flags possible strands of hair, marks their locations, and shows a magnified view for inspection.
 
 Turn details that require frame-by-frame searching into candidate locations for human review and records, with potential pilots in linen inspection and textile foreign-material screening.
 
@@ -88,11 +90,13 @@ Turn details that require frame-by-frame searching into candidate locations for 
 [Video, key frames, and application scope](cases/08-fine-detail.md) · [Open player](https://skywalkerhm.github.io/Fold-X/en/cases/08-fine-detail.html)
 
 
-### 09 · Video generation & cross-shot consistency
+### 09 · Video generation and cross-shot consistency
 
 A 50-second science-fiction sample illustrates an exploration of one-click video generation, with attention to character appearance, settings, lighting and color across shots.
 
-[ One-click video generation · Silent Payload ](cases/09-video-generation.md) · [Video](https://skywalkerhm.github.io/Fold-X/en/cases/09-video-generation.html)
+![One-click video generation · Silent Payload](../assets/cases/video-generation/ship.png)
+
+[One-click video generation · Silent Payload](cases/09-video-generation.md) · [Video](https://skywalkerhm.github.io/Fold-X/en/cases/09-video-generation.html)
 
 ### 10 · Depth estimation and 3D reconstruction
 
@@ -103,17 +107,13 @@ Estimate depth from a kitchen photo, or turn a short video taken around a stack 
 
 [Case details](cases/10-depth-workbench.md) · [Open the depth workbench](https://121.41.214.107:8880/)
 
-## What Fold-X can do
+## Using the API
 
-Fold-X turns task information, goals, and constraints into decisions that an application can act on or review. Inputs may include text, images, or structured state information, depending on the service interface. After an action, the application can return the updated state for the next decision.
+Text tasks include classification, evidence checks, and scoring, including tasks that rely on context and specialist terminology in Chinese.
 
-| Application area | The decision task |
-|---|---|
-| Text and business documents | Classification, condition checks, evidence verification, scoring, and multi-item review, with attention to context, references, and domain-specific language in Chinese |
-| Images and video | Screening candidates using a description or reference image, locating video segments, and examining visual details |
-| Ongoing action and coordination | Choosing the next step in games, simulations, and workflows, or coordinating connected decision points as conditions change |
+Flash-1.3 accepts text and images. Send a task and its options, then use the returned judgment in your application. Your application handles permissions, fallbacks, and human review. Fold-X Max has completed training. Contact the team about model availability.
 
-**API workflow: provide the task and options → receive a decision → act and return the updated state.** Flash-1.3 currently provides text and image APIs. Contact the team about Light and Pro availability; benchmark versions are not necessarily online service versions. More complex applications require scenario-specific integration and evaluation. The application remains responsible for execution permissions, fallbacks, and human review.
+[API guide](docs/api.md) · [Request access](docs/contact.md) · [FAQ](docs/faq.md)
 
 ## Research behind the work
 
