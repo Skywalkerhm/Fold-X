@@ -6,6 +6,8 @@
 
 Fold-X helps applications decide what to do next and where to look. It can read game states, match a description to a video frame, and flag details for a person to inspect.
 
+**Flash capability update · December 1**　Flash can check several conditions in one image and locate objects described in words. It returns a box for each match and an empty result when it finds none.
+
 - **[Choose and coordinate actions](https://skywalkerhm.github.io/Fold-X/en/#01-go)** · 01–04　From choosing a move in Go to coordinating signals across 62 intersections.
 - **[Find and interpret visual details](https://skywalkerhm.github.io/Fold-X/en/#05-visual)** · 05–08　Use words or a reference image to find a scene, examine an artwork, or inspect bedding.
 - **[Generate video and reconstruct space](https://skywalkerhm.github.io/Fold-X/en/#video-generation)** · 09–10　Explore continuity across shots, estimate depth in a photo, and rotate a reconstructed 3D object.
@@ -57,7 +59,7 @@ Fold-X participates in signal decisions across 62 intersections as simulated tra
 
 ### 05 · Visual search with language — Monitoring and video search
 
-Describe an object, an activity, or a combination of conditions in natural language. Fold-X evaluates whether a scene matches. The monitoring application records matching frames, while video search returns candidate thumbnails and timestamps for review.
+Describe what you want to find. Flash checks sampled frames for a match. In the recording search app, you can jump to a match, preview it, and export the clip. For a live feed, the monitoring service can send a snapshot when your condition is met.
 
 [![Natural-language visual search](../assets/cases/visual/monitor-results.jpg)](cases/05-visual.md)
 
@@ -110,6 +112,8 @@ Estimate depth from a kitchen photo, or turn a short video taken around a stack 
 ## Using the API
 
 Text tasks include classification, evidence checks, and scoring, including tasks that rely on context and specialist terminology in Chinese.
+
+**One order, five questions**　In a Flash API test, a single request described a paid order whose customer had received the invoice while the parcel was still in the warehouse. Flash marked the order as paid, the invoice as received, and the parcel as unshipped. It also selected “ship” as the next action and “awaiting shipment” as the order stage.
 
 Flash-1.3 accepts text and images. Send a task and its options, then use the returned judgment in your application. Your application handles permissions, fallbacks, and human review. Fold-X Max has completed training. Contact the team about model availability.
 

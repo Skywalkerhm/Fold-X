@@ -4,7 +4,7 @@
 
 **Connecting language to visual content — Describe what you want to find.**
 
-Describe an object, an activity, or a combination of conditions in natural language. Fold-X evaluates whether a scene matches. The monitoring application records matching frames, while video search returns candidate thumbnails and timestamps for review.
+Describe what you want to find. Flash checks sampled frames for a match. In the recording search app, you can jump to a match, preview it, and export the clip. For a live feed, the monitoring service can send a snapshot when your condition is met.
 
 ## The next step in the capability story
 

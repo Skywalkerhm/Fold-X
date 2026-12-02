@@ -14,6 +14,10 @@ Fold-X is a real-time multimodal analysis model trained at low cost. **Fold-X Fl
 
 Video search, games, robotics, and traffic demos combine Fold-X with an application. Frame extraction, action execution, environment connections, and presentation require integration. The API does not take over an entire application simply because a demo shows it.
 
+## Visual localization and live monitoring
+
+Describe a target to get up to eight bounding boxes, with normalized and pixel coordinates. A request can return zero boxes. For live monitoring, a separate service accepts RTSP or HTTPS-FLV streams and sends a snapshot when a frame matches your condition. Ask about access to the monitoring service when requesting a trial.
+
 ## Start a trial
 
 1. [Contact the team](contact.md) with your task, expected volume, and quality, latency, or cost targets.
@@ -49,4 +53,4 @@ The current manuals describe point-based and time-based access. Point-based text
 
 Measure API performance from the client sending a request to receiving the complete result. The image fields `inference_seconds` and `elapsed_seconds` measure work within the service; the latter excludes upload and image decoding and is not complete end-to-end API latency.
 
-This summary is based on service manuals retrieved on November 14, 2026. No paid inference was performed for this update. Full manuals are supplied with access. Public documentation covers usage, not internal implementation.
+Core API details follow the November 14, 2026 service manuals. Localization and live monitoring follow the December 1 capability review. Image size limits depend on the endpoint and service version. No paid inference was performed for this update. Full manuals are supplied with access. Public documentation covers usage, not internal implementation.
