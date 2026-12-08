@@ -4,7 +4,7 @@
 
 **Fold-X: a real-time multimodal analysis model trained at low cost—more accurate, faster, and more cost-efficient.**
 
-Fold-X helps applications decide what to do next and where to look. It can read game states, match a description to a video frame, and flag details for a person to inspect.
+Fold-X supports natural language video search, image retrieval, and visual inspection. Describe a scene to find the matching moment in a recording. In simulations, Fold-X also makes decisions as conditions change, from adjusting traffic signals to choosing a robot’s next move.
 
 **Flash capability update · December 1**　Flash can check several conditions in one image and locate objects described in words. It returns a box for each match and an empty result when it finds none.
 
