@@ -14,34 +14,50 @@ Fold-X supports natural language video search, image retrieval, and visual inspe
 
 [Open the interactive showcase](https://skywalkerhm.github.io/Fold-X/en/) · [API guide](docs/api.md)
 
-## Fold-X benchmark scores
+## Fold-X and other models across six benchmarks
 
-Ultra 1.2 scored 89.0 out of 100 overall and reached 98.3% on JevBench. Max 1.2 led the six versions on sentiment classification (97.0%) and banking intent detection (80.5%).
+Fold-X took the top three spots among the seven models with results on all six benchmarks. Ultra 1.2 scored 89.0 overall, 2.8 points ahead of TypeSafe Jev 1.13. Ultra 1.2 led JevBench and C-Eval, while Max 1.2 led SST-2 and Banking77.
 
-| Version | Overall | JevBench<br>Mixed tasks | SST-2<br>Sentiment | AG News<br>News topics | Banking77<br>Banking intents | BoolQ<br>Reading QA | C-Eval<br>Chinese exams |
+| Model | Overall | JevBench<br>Mixed tasks | SST-2<br>Sentiment | AG News<br>News topics | Banking77<br>Banking intents | BoolQ<br>Reading QA | C-Eval<br>Chinese exams |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Ultra 1.2 | **89.0** | **98.3%** | 95.5% | 86.0% | 75.0% | 89.3% | **90.1%** |
-| Ultra | 88.1 | 92.2% | 93.0% | **88.0%** | 76.5% | **90.7%** | 88.2% |
-| Max 1.2 | 86.9 | 88.3% | **97.0%** | 87.5% | **80.5%** | 82.0% | 86.3% |
-| Max | 85.2 | 82.3% | 93.0% | **88.0%** | 79.5% | 89.3% | 79.2% |
-| Pro | 82.4 | 83.5% | 94.0% | 85.0% | 69.0% | 89.3% | 73.3% |
-| Flash 1.3 | 79.6 | 75.3% | 91.5% | 86.5% | 67.0% | 85.3% | 72.2% |
+| 🟢 **Fold-X Ultra 1.2** | **89.0** | **98.3%** | 95.5% | 86.0% | 75.0% | 89.3% | **90.1%** |
+| 🟢 **Fold-X Ultra** | 88.1 | 92.2% | 93.0% | 88.0% | 76.5% | 90.7% | 88.2% |
+| 🟢 **Fold-X Max 1.2** | 86.9 | 88.3% | **97.0%** | 87.5% | **80.5%** | 82.0% | 86.3% |
+| TypeSafe Jev 1.13 | 86.2 | 86.6% | 95.4% | 85.8% | 76.4% | **91.3%** | 81.4% |
+| 🟢 **Fold-X Max** | 85.2 | 82.3% | 93.0% | 88.0% | 79.5% | 89.3% | 79.2% |
+| 🟢 **Fold-X Pro** | 82.4 | 83.5% | 94.0% | 85.0% | 69.0% | 89.3% | 73.3% |
+| 🟢 **Fold-X Flash 1.3** | 79.6 | 75.3% | 91.5% | 86.5% | 67.0% | 85.3% | 72.2% |
+| Claude Sonnet 5 | — | — | 95.6% | 89.6% | 77.4% | — | — |
+| Gemma-4-E4B | — | — | 95.2% | 86.2% | 67.0% | 82.2% | 48.1% |
+| GPT-5-mini | — | — | 95.0% | 80.2% | 73.6% | — | — |
+| Kev-4B | — | 66.2% | — | — | — | — | — |
+| Kev-8B | — | 71.4% | — | — | — | — | — |
+| Laya (421M) | — | 58.4% | 92.0% | **90.6%** | 38.2% | — | — |
+| Qwen3.8-27B | — | — | 95.4% | 86.7% | 77.4% | 87.6% | 76.3% |
 
-The overall score is the unweighted mean of six accuracy percentages. Samples and splits vary. For C-Eval, Max 1.2 used a 52-subject sample and Flash 1.3 used the validation split.
+Overall scores average all six accuracies equally. A dash indicates a missing result. Models with missing results have no overall score. Samples, thresholds and splits vary across reports.
 
 <details>
 <summary>JevBench by difficulty and C-Eval by subject group</summary>
 
-The first three columns cover JevBench (48, 72 and 111 questions). The final two cover C-Eval (160 and 95 questions). A dash indicates an unreported score.
+The first three columns cover JevBench (48, 72 and 111 questions). The final two cover C-Eval (160 and 95 questions). For C-Eval, Max 1.2 used a 52-subject sample and Flash 1.3 used the validation split. Gemma-4-E4B, Qwen3.8-27B and TypeSafe Jev 1.13 used the test split.
 
-| Version | Easy | Standard | Hard | Non-computational | STEM calculations |
+| Model | Easy | Standard | Hard | Non-computational | STEM calculations |
 |---|---:|---:|---:|---:|---:|
-| Ultra 1.2 | **100.0%** | **100.0%** | **96.4%** | 88.0% | **93.7%** |
-| Ultra | **100.0%** | 98.6% | 84.7% | **90.0%** | 85.3% |
-| Max 1.2 | — | — | — | — | — |
-| Max | **100.0%** | 95.8% | 65.8% | 81.9% | 74.7% |
-| Pro | **100.0%** | 95.8% | 68.5% | 75.6% | 69.5% |
-| Flash 1.3 | **100.0%** | 91.7% | 54.1% | 76.3% | 65.3% |
+| 🟢 **Fold-X Ultra 1.2** | **100.0%** | **100.0%** | **96.4%** | 88.0% | **93.7%** |
+| 🟢 **Fold-X Ultra** | **100.0%** | 98.6% | 84.7% | **90.0%** | 85.3% |
+| 🟢 **Fold-X Max 1.2** | — | — | — | — | — |
+| TypeSafe Jev 1.13 | **100.0%** | 98.6% | 73.0% | 84.3% | 76.6% |
+| 🟢 **Fold-X Max** | **100.0%** | 95.8% | 65.8% | 81.9% | 74.7% |
+| 🟢 **Fold-X Pro** | **100.0%** | 95.8% | 68.5% | 75.6% | 69.5% |
+| 🟢 **Fold-X Flash 1.3** | **100.0%** | 91.7% | 54.1% | 76.3% | 65.3% |
+| Claude Sonnet 5 | — | — | — | — | — |
+| Gemma-4-E4B | — | — | — | 54.3% | 37.9% |
+| GPT-5-mini | — | — | — | — | — |
+| Kev-4B | **100.0%** | 88.9% | 36.9% | — | — |
+| Kev-8B | **100.0%** | 93.1% | 45.1% | — | — |
+| Laya (421M) | 95.8% | 69.4% | 35.1% | — | — |
+| Qwen3.8-27B | — | — | — | 81.4% | 67.8% |
 
 </details>
 
