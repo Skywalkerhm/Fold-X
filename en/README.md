@@ -14,6 +14,39 @@ Fold-X supports natural language video search, image retrieval, and visual inspe
 
 [Open the interactive showcase](https://skywalkerhm.github.io/Fold-X/en/) · [API guide](docs/api.md)
 
+## Fold-X benchmark scores
+
+Ultra 1.2 scored 89.0 out of 100 overall and reached 98.3% on JevBench. Max 1.2 led the six versions on sentiment classification (97.0%) and banking intent detection (80.5%).
+
+| Version | Overall | JevBench<br>Mixed tasks | SST-2<br>Sentiment | AG News<br>News topics | Banking77<br>Banking intents | BoolQ<br>Reading QA | C-Eval<br>Chinese exams |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Ultra 1.2 | **89.0** | **98.3%** | 95.5% | 86.0% | 75.0% | 89.3% | **90.1%** |
+| Ultra | 88.1 | 92.2% | 93.0% | **88.0%** | 76.5% | **90.7%** | 88.2% |
+| Max 1.2 | 86.9 | 88.3% | **97.0%** | 87.5% | **80.5%** | 82.0% | 86.3% |
+| Max | 85.2 | 82.3% | 93.0% | **88.0%** | 79.5% | 89.3% | 79.2% |
+| Pro | 82.4 | 83.5% | 94.0% | 85.0% | 69.0% | 89.3% | 73.3% |
+| Flash 1.3 | 79.6 | 75.3% | 91.5% | 86.5% | 67.0% | 85.3% | 72.2% |
+
+The overall score is the unweighted mean of six accuracy percentages. Samples and splits vary. For C-Eval, Max 1.2 used a 52-subject sample and Flash 1.3 used the validation split.
+
+<details>
+<summary>JevBench by difficulty and C-Eval by subject group</summary>
+
+The first three columns cover JevBench (48, 72 and 111 questions). The final two cover C-Eval (160 and 95 questions). A dash indicates an unreported score.
+
+| Version | Easy | Standard | Hard | Non-computational | STEM calculations |
+|---|---:|---:|---:|---:|---:|
+| Ultra 1.2 | **100.0%** | **100.0%** | **96.4%** | 88.0% | **93.7%** |
+| Ultra | **100.0%** | 98.6% | 84.7% | **90.0%** | 85.3% |
+| Max 1.2 | — | — | — | — | — |
+| Max | **100.0%** | 95.8% | 65.8% | 81.9% | 74.7% |
+| Pro | **100.0%** | 95.8% | 68.5% | 75.6% | 69.5% |
+| Flash 1.3 | **100.0%** | 91.7% | 54.1% | 76.3% | 65.3% |
+
+</details>
+
+[Fold-X Developer Portal · Dec 12, 2026](https://www.krinobot.com/#model-benchmark) · [Benchmark appendix](appendices/benchmarks.md)
+
 ## Explore the ten cases
 
 ### 01 · Strategic judgment — Go
@@ -128,12 +161,6 @@ Three public preprints document the team's research on inference quality, effici
 - **[Task presentation and execution paths shape LLM mathematical performance](https://arxiv.org/abs/2611.11102)**: studies how task presentation and available information affect mathematical answers, with paired comparisons showing task-dependent contributions.
 
 These are arXiv preprints, not evidence of peer-review acceptance or independent product certification. Consult each paper for its experimental conditions and limitations. No unpublished implementation details are included here.
-
-## Benchmark appendix
-
-Benchmark results demonstrate Fold-X’s ability to make decisions from text, locate objects in images, and judge quantities and spatial relationships.
-
-[Explore the benchmark appendix](appendices/benchmarks.md)
 
 ## Get started
 
